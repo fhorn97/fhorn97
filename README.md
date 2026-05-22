@@ -1,4 +1,4 @@
-# Hey, I'm Frazier 👋
+# Hey, I'm Frazier
 
 **Founder & CEO** building operational intelligence infrastructure for service industries.
 
@@ -6,35 +6,36 @@ I'm a solo technical founder — I design, build, and ship. My background spans 
 
 ## What I'm Building
 
-🚀 **[ServiceSync AI](https://servicesync.io)** — AI-driven decision layer for automotive fixed operations. Turning service department chaos into structured, actionable intelligence.
+**[ServiceSync AI](https://servicesync.io)** — AI-driven decision layer for automotive fixed operations. Turning service department chaos into structured, actionable intelligence.
 
 **HornHaus Technologies, Inc.** — the parent company, incorporated in Delaware.
 
 ## Background
 
-🎓 **Boston University** — B.A. Computer Science & Economics  
-🎓 **Columbia University** — M.S. Technology Management  
+**Boston University** — B.A. Computer Science & Economics  
+**Columbia University** — M.S. Technology Management  
 
 ## Technical Range
 
 | Domain | What I've Built |
 |--------|----------------|
-| **AI/ML** | LangChain ingestion pipelines, screenpipe plugins, classification models |
-| **Full-Stack** | Node.js/Express/Angular apps, Django, REST APIs, Redis |
-| **Mobile** | Android apps (Java/Kotlin) with speech-to-text, persistence |
-| **Data** | Web scrapers, data pipelines, Jupyter notebooks, SQLite/Postgres |
-| **Automation** | Notion API systems, finance trackers, Cloudflare Workers |
-| **Infrastructure** | AWS (EC2, S3), Supabase, Docker, Tailscale |
+| AI/ML | LangChain ingestion pipelines, screenpipe plugins, classification models |
+| Full-Stack | Node.js/Express/Angular apps, Django, REST APIs, Redis |
+| Mobile | Android apps (Java/Kotlin) with speech-to-text, persistence |
+| Data | Web scrapers, data pipelines, Jupyter notebooks, SQLite/Postgres |
+| Systems | B+ tree (C++), network protocols (Java), search algorithms |
+| Automation | Notion API systems, finance trackers, Cloudflare Workers |
+| Infrastructure | AWS (EC2, S3), Supabase, Docker, Tailscale |
 
 ## Featured Projects
 
-📄 [`langchain-ingestion`](https://github.com/fhorn97/langchain-ingestion) — Document ingestion pipeline with chunking, embedding, and vector storage  
-🧠 [`notion-adhd-system`](https://github.com/fhorn97/notion-adhd-system) — Automated Notion workspace for ADHD productivity via API  
-🔌 [`screenpipe-plugins`](https://github.com/fhorn97/screenpipe-plugins) — AI plugins for real-time screen/audio processing  
-💰 [`FinanceTracker`](https://github.com/fhorn97/FinanceTracker) — Python-powered personal finance automation  
-🌐 [`cs412-fullstack-webdev`](https://github.com/fhorn97/cs412-fullstack-webdev) — Full-stack coursework: Node.js, Express, Angular, Redis  
-📱 [`android-apps-bu`](https://github.com/fhorn97/android-apps-bu) — Mobile apps with speech recognition and persistence  
-⭐ [`ml-star-classification`](https://github.com/fhorn97/ml-star-classification) — ML classification with KNN and feature engineering  
+[`langchain-ingestion`](https://github.com/fhorn97/langchain-ingestion) — Document ingestion pipeline with chunking, embedding, and vector storage  
+[`bplustree-cpp`](https://github.com/fhorn97/bplustree-cpp) — B+ Tree data structure implementation in C++  
+[`screenpipe-plugins`](https://github.com/fhorn97/screenpipe-plugins) — AI plugins for real-time screen/audio processing  
+[`eight-puzzle-solver`](https://github.com/fhorn97/eight-puzzle-solver) — AI search algorithms (BFS, DFS, Greedy, A*)  
+[`cs412-fullstack-webdev`](https://github.com/fhorn97/cs412-fullstack-webdev) — Full-stack coursework: Node.js, Express, Angular, Redis  
+[`network-simulator-rdt`](https://github.com/fhorn97/network-simulator-rdt) — Reliable data transfer protocol over lossy network  
+[`FinanceTracker`](https://github.com/fhorn97/FinanceTracker) — Python-powered personal finance automation  
 
 ## Philosophy
 
